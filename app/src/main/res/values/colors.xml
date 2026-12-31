@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- OKLCH Apple HIG Coral-Orange Brand Tokens -->
+    <color name="brand_vermilion">#FFE96143</color>
+    <color name="brand_burnt_orange">#FFBE3F22</color>
+    <color name="brand_primary_light">#FFBE3F22</color>
+    <color name="brand_primary_container_light">#FFFFE6DF</color>
+    <color name="brand_on_primary_container_light">#FF5D1607</color>
+
+    <!-- Light Canvas & Surface Tokens (Alabaster & Pure White) -->
+    <color name="canvas_light">#FFF6F3F1</color>
+    <color name="surface_container_light">#FFFFFFFF</color>
+    <color name="outline_light">#FFDDD8D4</color>
+    <color name="on_surface_light">#FF181412</color>
+    <color name="on_surface_variant_light">#FF534D4A</color>
+
+    <!-- Home-Screen Widget (Light Mode) -->
+    <color name="widget_bg">#FFFFFFFF</color>
+    <color name="widget_border">#FFDDD8D4</color>
+    <color name="widget_pill_bg">#FFFFE6DF</color>
+    <color name="widget_pill_text">#FF5D1607</color>
+    <color name="widget_eyebrow">#FF6C6663</color>
+    <color name="widget_title">#FF181412</color>
+    <color name="widget_subtitle">#FF534D4A</color>
+
+    <!-- Core Base Constants -->
+    <color name="black">#FF09090A</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

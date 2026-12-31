@@ -1,0 +1,538 @@
+{
+  "tracks": [
+    {
+      "number": 1,
+      "name": "Internet of Things",
+      "statusNote": "",
+      "requiresLabBatch": false,
+      "subjects": [
+        {
+          "code": "EC0625",
+          "name": "IoT Programming",
+          "coordinator": "Dr. Minesh Thaker",
+          "note": "",
+          "sections": [
+            {
+              "label": "A",
+              "branches": "CE / Cyber / IT / EL / ICT / Mech",
+              "isCe": true,
+              "faculty": "Dr. Minesh Thaker",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
+                { "day": "MON", "start": "14:50", "end": "16:30", "room": "-", "kind": "PRACTICAL" },
+                { "day": "WED", "start": "10:40", "end": "11:30", "room": "-", "kind": "MINOR" }
+              ]
+            },
+            {
+              "label": "B",
+              "branches": "CSE",
+              "isCe": false,
+              "faculty": "EC FACULTY-5",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-27", "kind": "MINOR" },
+                { "day": "THU", "start": "10:40", "end": "12:20", "room": "-", "kind": "PRACTICAL" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "LH-21", "kind": "MINOR" }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "EC0627",
+          "name": "Security and Privacy in IoT",
+          "coordinator": "Dr. Divyangna Gandhi",
+          "note": "",
+          "sections": [
+            {
+              "label": "A",
+              "branches": "CE / Cyber / IT / EL / ICT / Mech",
+              "isCe": true,
+              "faculty": "EC FACULTY-4",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
+                { "day": "THU", "start": "10:40", "end": "12:20", "room": "-", "kind": "PRACTICAL" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" }
+              ]
+            },
+            {
+              "label": "B",
+              "branches": "CSE",
+              "isCe": false,
+              "faculty": "Dr. Divyangna Gandhi",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-27", "kind": "MINOR" },
+                { "day": "MON", "start": "14:50", "end": "16:30", "room": "-", "kind": "PRACTICAL" },
+                { "day": "WED", "start": "10:40", "end": "11:30", "room": "-", "kind": "MINOR" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Robotics & Automation",
+      "statusNote": "14:50–16:30 double period is assumed to be the lab (B1/B2). Mini Project schedule not announced.",
+      "requiresLabBatch": true,
+      "subjects": [
+        {
+          "code": "ME0635",
+          "name": "Control of Robotic Systems",
+          "coordinator": "Prof. Hardik Mehta",
+          "note": "The source does not label lecture vs. lab slots; the 14:50–16:30 double period is assumed to be the lab.",
+          "sections": [
+            {
+              "label": "A",
+              "branches": "CSE+Cyber",
+              "isCe": false,
+              "faculty": "Dr. A D Dhass",
+              "labB1Faculty": "Dr. A D Dhass (Lab A1)",
+              "labB2Faculty": "Prof. Hardik Mehta (Lab A2)",
+              "slots": [
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-21", "kind": "LECTURE" },
+                { "day": "THU", "start": "10:40", "end": "11:30", "room": "LH-21", "kind": "LECTURE" },
+                { "day": "THU", "start": "14:50", "end": "16:30", "room": "-", "kind": "PRACTICAL_LAB" }
+              ]
+            },
+            {
+              "label": "B",
+              "branches": "COMP+IT+ICT+ELE+EC+AUTO (source: COMP+IT++ICT+ELE+EC+AUTO)",
+              "isCe": true,
+              "faculty": "Prof. Hardik Mehta",
+              "labB1Faculty": "Prof. Hardik Mehta",
+              "labB2Faculty": "Dr. A D Dhass",
+              "slots": [
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "-", "kind": "LECTURE" },
+                { "day": "THU", "start": "10:40", "end": "11:30", "room": "-", "kind": "LECTURE" },
+                { "day": "MON", "start": "14:50", "end": "16:30", "room": "-", "kind": "PRACTICAL_LAB" }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "ME0636",
+          "name": "Mini Project",
+          "coordinator": "Dr Dhiren Patel / Prof Jignesh Patel",
+          "note": "Schedule not announced.",
+          "sections": [
+            {
+              "label": "CE",
+              "branches": "All enrolled branches",
+              "isCe": true,
+              "faculty": "Dr Dhiren Patel / Prof Jignesh Patel",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Renewable Energy",
+      "statusNote": "",
+      "requiresLabBatch": false,
+      "subjects": [
+        {
+          "code": "EL0631",
+          "name": "Energy Audit (minor)",
+          "coordinator": "Dr. Vineeta Chauhan",
+          "note": "",
+          "sections": [
+            {
+              "label": "A",
+              "branches": "CSE-CVL",
+              "isCe": false,
+              "faculty": "Dr. Vineeta Chauhan",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-20", "kind": "MINOR" },
+                { "day": "WED", "start": "11:30", "end": "12:20", "room": "LH-21", "kind": "MINOR" },
+                { "day": "THU", "start": "15:40", "end": "16:30", "room": "LH-21", "kind": "MINOR" }
+              ]
+            },
+            {
+              "label": "B",
+              "branches": "Auto-CE-IT-ICT-EC-Cyber",
+              "isCe": true,
+              "faculty": "Prof. Ruchit Soni",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "14:50", "end": "16:30", "room": "-", "kind": "PRACTICAL" },
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "EL0632",
+          "name": "Photovoltaic System (minor)",
+          "coordinator": "Dr. Rashmi Sharma",
+          "note": "Listed as EI0632 (capital I typo) in the source spreadsheet image.",
+          "sections": [
+            {
+              "label": "A",
+              "branches": "CSE-CVL",
+              "isCe": false,
+              "faculty": "Dr. Rashmi Sharma",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "14:50", "end": "16:30", "room": "LH-21", "kind": "PRACTICAL" },
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-21", "kind": "MINOR" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "LH-19", "kind": "MINOR" }
+              ]
+            },
+            {
+              "label": "B",
+              "branches": "Auto-CE-IT-ICT-EC-Cyber",
+              "isCe": true,
+              "faculty": "Dr. Rashmi Sharma",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
+                { "day": "WED", "start": "11:30", "end": "12:20", "room": "-", "kind": "MINOR" },
+                { "day": "THU", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Sustainable Materials and Technology",
+      "statusNote": "Open to all branches.",
+      "requiresLabBatch": false,
+      "subjects": [
+        {
+          "code": "MME0613",
+          "name": "Introduction to Nano Materials",
+          "coordinator": "Gaurav Awasthi",
+          "note": "",
+          "sections": [
+            {
+              "label": "All",
+              "branches": "All branches",
+              "isCe": true,
+              "faculty": "Gaurav Awasthi",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" },
+                { "day": "THU", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "MME0616",
+          "name": "Failure Analysis",
+          "coordinator": "Gaurav Awasthi",
+          "note": "",
+          "sections": [
+            {
+              "label": "All",
+              "branches": "All branches",
+              "isCe": true,
+              "faculty": "Dr. K. Santhy",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" },
+                { "day": "MON", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" },
+                { "day": "WED", "start": "10:40", "end": "11:30", "room": "-", "kind": "MINOR" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Smart and Sustainable Engineering",
+      "statusNote": "",
+      "requiresLabBatch": false,
+      "subjects": [
+        {
+          "code": "CV0672",
+          "name": "Smart City Planning",
+          "coordinator": "Dr. Jishnu Gohel",
+          "note": "",
+          "sections": [
+            {
+              "label": "A",
+              "branches": "IT+CE+ICT+Mech",
+              "isCe": true,
+              "faculty": "Dr. Jishnu Gohel",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-13", "kind": "MINOR" },
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-27", "kind": "MINOR" },
+                { "day": "WED", "start": "10:40", "end": "11:30", "room": "-", "kind": "MINOR" }
+              ]
+            },
+            {
+              "label": "B",
+              "branches": "CSE only",
+              "isCe": false,
+              "faculty": "Dr. Jishnu Gohel",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "WED", "start": "11:30", "end": "12:20", "room": "-", "kind": "MINOR" },
+                { "day": "THU", "start": "10:40", "end": "11:30", "room": "LH-3", "kind": "MINOR" },
+                { "day": "THU", "start": "11:30", "end": "12:20", "room": "LH-3", "kind": "MINOR" }
+              ]
+            },
+            {
+              "label": "C",
+              "branches": "CSE+Auto+Cyber+EL+EC",
+              "isCe": false,
+              "faculty": "Mr. Ritesh Patel",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "14:50", "end": "15:40", "room": "LH-21", "kind": "MINOR" },
+                { "day": "MON", "start": "15:40", "end": "16:30", "room": "LH-21", "kind": "MINOR" },
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-21", "kind": "MINOR" }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "CV0673",
+          "name": "Smart and Sustainable Transportation",
+          "coordinator": "Dr. Priyank Trivedi",
+          "note": "",
+          "sections": [
+            {
+              "label": "A",
+              "branches": "IT+CE+ICT+Mech",
+              "isCe": true,
+              "faculty": "Dr. Priyank Trivedi",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "WED", "start": "11:30", "end": "12:20", "room": "LH-21", "kind": "MINOR" },
+                { "day": "THU", "start": "10:40", "end": "11:30", "room": "LH-21", "kind": "MINOR" },
+                { "day": "THU", "start": "11:30", "end": "12:20", "room": "LH-21", "kind": "MINOR" }
+              ]
+            },
+            {
+              "label": "B",
+              "branches": "CSE",
+              "isCe": false,
+              "faculty": "Dr. Priyank Trivedi",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-19", "kind": "MINOR" },
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-20", "kind": "MINOR" },
+                { "day": "WED", "start": "10:40", "end": "11:30", "room": "-", "kind": "MINOR" }
+              ]
+            },
+            {
+              "label": "C",
+              "branches": "CSE+Auto+Cyber+EL+EC",
+              "isCe": false,
+              "faculty": "Prof. Shantamallapa",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-20", "kind": "MINOR" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "LH-21", "kind": "MINOR" },
+                { "day": "THU", "start": "15:40", "end": "16:30", "room": "LH-21", "kind": "MINOR" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Automotive Automation",
+      "statusNote": "",
+      "requiresLabBatch": false,
+      "subjects": [
+        {
+          "code": "AU0634",
+          "name": "Electric and Hybrid Vehicles",
+          "coordinator": "Madhusudan Barot",
+          "note": "Non-CE row lists \"CSE/ Cyler/ICT/EC\" in source spreadsheet (typo for Cyber).",
+          "sections": [
+            {
+              "label": "CSE+",
+              "branches": "CSE/Cyber/ICT/EC",
+              "isCe": false,
+              "faculty": "Madhusudan Barot",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
+                { "day": "MON", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" }
+              ]
+            },
+            {
+              "label": "CE",
+              "branches": "CE/IT/Mech",
+              "isCe": true,
+              "faculty": "Marnish Modi",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" },
+                { "day": "WED", "start": "11:30", "end": "12:20", "room": "-", "kind": "MINOR" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "AU0633",
+          "name": "Autonomous Vehicle",
+          "coordinator": "Jinesh Kamdar",
+          "note": "Non-CE row lists \"CSE/ Cyler/ICT/EC\" in source spreadsheet (typo for Cyber).",
+          "sections": [
+            {
+              "label": "CE",
+              "branches": "CE/IT/Mech",
+              "isCe": true,
+              "faculty": "Madhusudan Barot",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" },
+                { "day": "THU", "start": "11:30", "end": "12:20", "room": "-", "kind": "MINOR" },
+                { "day": "THU", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" }
+              ]
+            },
+            {
+              "label": "CSE+",
+              "branches": "CSE/Cyber/ICT/EC",
+              "isCe": false,
+              "faculty": "Jinesh Kamdar",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
+                { "day": "MON", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" },
+                { "day": "THU", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Cyber Security",
+      "statusNote": "Schedule not announced.",
+      "requiresLabBatch": false,
+      "subjects": [
+        {
+          "code": "CY0612",
+          "name": "Introduction to OT Security",
+          "coordinator": "Vedantgiri Gosai",
+          "note": "Schedule not announced.",
+          "sections": [
+            {
+              "label": "CE",
+              "branches": "Enrolled branches",
+              "isCe": true,
+              "faculty": "Vedantgiri Gosai",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": []
+            }
+          ]
+        },
+        {
+          "code": "CY0613",
+          "name": "Introduction to PIMS",
+          "coordinator": "Sachin Kadlag",
+          "note": "Schedule not announced.",
+          "sections": [
+            {
+              "label": "CE",
+              "branches": "Enrolled branches",
+              "isCe": true,
+              "faculty": "Sachin Kadlag",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "name": "Artificial Intelligence",
+      "statusNote": "Rooms B403 / B402-A preserved verbatim from source sheet.",
+      "requiresLabBatch": false,
+      "subjects": [
+        {
+          "code": "ICT0608",
+          "name": "Introduction to Generative AI and Agentic AI",
+          "coordinator": "Mr. Gunjan Dashore",
+          "note": "Thu 14:50–16:30 falls in the core MINOR2 block; Mon/Wed fall in MINOR1.",
+          "sections": [
+            {
+              "label": "A",
+              "branches": "CE",
+              "isCe": true,
+              "faculty": "Mr. Gunjan Dashore",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "14:50", "end": "16:30", "room": "B403", "kind": "MINOR" },
+                { "day": "WED", "start": "10:40", "end": "12:20", "room": "B402-A", "kind": "PRACTICAL" },
+                { "day": "THU", "start": "14:50", "end": "16:30", "room": "B402-A", "kind": "PRACTICAL" }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "ICT0609",
+          "name": "Next-Generation AI Project",
+          "coordinator": "Dr. Khushbu Maurya",
+          "note": "Project component only, no class slots.",
+          "sections": [
+            {
+              "label": "CE",
+              "branches": "CE",
+              "isCe": true,
+              "faculty": "Dr. Khushbu Maurya",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "name": "IKS",
+      "statusNote": "No subjects or schedule announced.",
+      "requiresLabBatch": false,
+      "subjects": []
+    }
+  ]
+}

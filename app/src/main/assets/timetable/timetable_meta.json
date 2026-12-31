@@ -1,0 +1,81 @@
+{
+  "institution": "Indus Institute of Technology and Engineering",
+  "university": "Indus University",
+  "program": "B.Tech Computer Engineering",
+  "semester": "Semester VI",
+  "term": "Jan–June 2027",
+  "periods": [
+    { "number": 1, "start": "09:00", "end": "09:50" },
+    { "number": 2, "start": "09:50", "end": "10:40" },
+    { "number": 3, "start": "10:40", "end": "11:30" },
+    { "number": 4, "start": "11:30", "end": "12:20" },
+    { "number": 5, "start": "12:20", "end": "13:10" },
+    { "number": 6, "start": "13:10", "end": "14:00" },
+    { "number": 7, "start": "14:00", "end": "14:50" },
+    { "number": 8, "start": "14:50", "end": "15:40" },
+    { "number": 9, "start": "15:40", "end": "16:30" }
+  ],
+  "subjects": [
+    { "key": "DS", "code": "CE0630", "name": "Data Science", "tag": "DE-I", "category": "CORE" },
+    { "key": "CNS", "code": "CE0634", "name": "Cryptography & Network Security", "tag": "", "category": "CORE" },
+    { "key": "SEUML", "code": "CE0616", "name": "Software Engineering with UML", "tag": "", "category": "CORE" },
+    { "key": "ATCD", "code": "CE0636", "name": "Automata Theory and Compiler Design", "tag": "", "category": "CORE" },
+    { "key": "MAD", "code": "CE0628", "name": "Mobile Application Development", "tag": "DE-II", "category": "ELECTIVE_A" },
+    { "key": "AJT", "code": "CE0618", "name": "Advanced Java Technology", "tag": "", "category": "ELECTIVE_A" },
+    { "key": "ADF", "code": "CE0619", "name": "Advance .Net Framework", "tag": "", "category": "ELECTIVE_A" },
+    { "key": "IOT", "code": "CE0622", "name": "Internet of Things", "tag": "DE-III", "category": "ELECTIVE_B" },
+    { "key": "DIS", "code": "CE0633", "name": "Distributed Systems", "tag": "DE-III", "category": "ELECTIVE_B" },
+    { "key": "RECESS", "code": "-", "name": "Recess", "tag": "Break", "category": "RECESS" },
+    { "key": "LIBRARY", "code": "-", "name": "Library", "tag": "Self-study", "category": "LIBRARY" },
+    { "key": "MINOR1", "code": "-", "name": "Minor Sub 1 Slot", "tag": "Reserved", "category": "MINOR_SLOT" },
+    { "key": "MINOR2", "code": "-", "name": "Minor Sub 2 Slot", "tag": "Reserved", "category": "MINOR_SLOT" }
+  ],
+  "teachers": [
+    { "code": "KM", "name": "Dr. Khushbu Maurya", "roleHint": "" },
+    { "code": "RM", "name": "Ms. Roma Mewadavala", "roleHint": "" },
+    { "code": "GD", "name": "Mr. Gunjan Dashore", "roleHint": "" },
+    { "code": "RAM", "name": "Dr. Rakhi Mutha", "roleHint": "" },
+    { "code": "PS", "name": "Ms. Pooja Sisodiya", "roleHint": "" },
+    { "code": "DPP", "name": "Dr. Dipali Panchal", "roleHint": "" },
+    { "code": "SW", "name": "Ms. Shwetal Sathwara", "roleHint": "" },
+    { "code": "SG", "name": "Ms. Suganya G.", "roleHint": "" },
+    { "code": "SK", "name": "Ms. Swati Koshti", "roleHint": "" },
+    { "code": "AV", "name": "Mr. Abhishek Vaghela", "roleHint": "" },
+    { "code": "PN", "name": "Mr. Paras Narkhede", "roleHint": "ATCD Lecture" },
+    { "code": "SD", "name": "Ms. Shreya Dubey", "roleHint": "ATCD Tutorial" }
+  ],
+  "auditNotes": [
+    {
+      "title": "Division D section for Distributed Systems",
+      "detail": "Division D appears under both S1 and S3 in the department timetable. Choose your assigned section (S1 or S3) if you take Distributed Systems."
+    },
+    {
+      "title": "Robotics & Automation (ME0635) practical slot",
+      "detail": "Monday 14:50–16:30 is shown as the lab slot (B1: Prof. Hardik Mehta, B2: Dr. A D Dhass). Thursday 10:40–11:30 sits inside your minor block. Confirm the exact lab time and room with your faculty."
+    },
+    {
+      "title": "Minor tracks still awaiting schedules",
+      "detail": "Cyber Security (Track 8), ME0636 Mini Project, and IKS (Track 11) have no class schedule listed yet. ICT0609 is project-only. Check with your coordinator for updates."
+    },
+    {
+      "title": "Rooms not listed for some minor classes",
+      "detail": "Several minor slots do not list a room yet and appear as \"Room not listed\". Tap any minor class to save your room locally. Rooms joined by \"/\" mean the class uses both rooms."
+    },
+    {
+      "title": "Open time inside minor blocks",
+      "detail": "If a minor subject uses only part of the reserved minor block, the remaining time shows as a free period. Artificial Intelligence (ICT0608) uses both Monday/Wednesday and Thursday afternoon blocks."
+    },
+    {
+      "title": "ATCD lectures and tutorials",
+      "detail": "Mr. Paras Narkhede is shown for ATCD lectures and Ms. Shreya Dubey for ATCD tutorials. Confirm any room or slot changes with your faculty."
+    },
+    {
+      "title": "Division C Monday, Tuesday, and Friday",
+      "detail": "On Monday and Friday, Division C has recess in Period 3 (10:40–11:30) and class in Period 4. Tuesday Period 7 Library is scheduled for Division C only."
+    },
+    {
+      "title": "Double-check department notices",
+      "detail": "Subject codes and room labels follow the department notice (for example, EL0632 Photovoltaic System and rooms B403 / B402-A). Always check with your faculty for last-minute changes."
+    }
+  ]
+}

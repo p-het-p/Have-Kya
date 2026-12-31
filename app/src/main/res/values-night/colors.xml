@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home-Screen Widget (Near-Black OLED Charcoal Mode) -->
+    <color name="widget_bg">#FF191715</color>
+    <color name="widget_border">#FF322E2C</color>
+    <color name="widget_pill_bg">#FF4A1D13</color>
+    <color name="widget_pill_text">#FFFFDDD3</color>
+    <color name="widget_eyebrow">#FF8B8784</color>
+    <color name="widget_title">#FFF2EFED</color>
+    <color name="widget_subtitle">#FFB3AEAB</color>
+</resources>

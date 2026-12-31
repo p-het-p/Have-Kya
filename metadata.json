@@ -1,0 +1,6 @@
+{
+  "name": "Have Kya?",
+  "description": "Have Kya? — LecKya? Ek tap, pata chal gaya. Offline personal timetable for B.Tech CE Semester VI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
