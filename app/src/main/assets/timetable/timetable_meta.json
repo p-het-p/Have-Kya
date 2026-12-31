@@ -41,8 +41,9 @@
     { "code": "SG", "name": "Ms. Suganya G.", "roleHint": "" },
     { "code": "SK", "name": "Ms. Swati Koshti", "roleHint": "" },
     { "code": "AV", "name": "Mr. Abhishek Vaghela", "roleHint": "" },
-    { "code": "PN", "name": "Mr. Paras Narkhede", "roleHint": "ATCD Lecture" },
-    { "code": "SD", "name": "Ms. Shreya Dubey", "roleHint": "ATCD Tutorial" }
+    { "code": "PN", "name": "Mr. Paras Narkhede", "roleHint": "" },
+    { "code": "SD", "name": "Ms. Shreya Dubey", "roleHint": "" },
+    { "code": "SP", "name": "Dr. Shefali Parihar", "roleHint": "" }
   ],
   "auditNotes": [
     {
@@ -50,12 +51,8 @@
       "detail": "Division D appears under both S1 and S3 in the department timetable. Choose your assigned section (S1 or S3) if you take Distributed Systems."
     },
     {
-      "title": "Robotics & Automation (ME0635) practical slot",
-      "detail": "Monday 14:50–16:30 is shown as the lab slot (B1: Prof. Hardik Mehta, B2: Dr. A D Dhass). Thursday 10:40–11:30 sits inside your minor block. Confirm the exact lab time and room with your faculty."
-    },
-    {
       "title": "Minor tracks still awaiting schedules",
-      "detail": "Cyber Security (Track 8), ME0636 Mini Project, and IKS (Track 11) have no class schedule listed yet. ICT0609 is project-only. Check with your coordinator for updates."
+      "detail": "Cyber Security (Track 7) has a class schedule listed only for the CSE section (CE section has no schedule yet). ME0636 Mini Project and IKS (Track 9) have no class schedule listed yet. ICT0609 is project-only. Check with your coordinator for updates."
     },
     {
       "title": "Rooms not listed for some minor classes",
@@ -66,12 +63,8 @@
       "detail": "If a minor subject uses only part of the reserved minor block, the remaining time shows as a free period. Artificial Intelligence (ICT0608) uses both Monday/Wednesday and Thursday afternoon blocks."
     },
     {
-      "title": "ATCD lectures and tutorials",
-      "detail": "Mr. Paras Narkhede is shown for ATCD lectures and Ms. Shreya Dubey for ATCD tutorials. Confirm any room or slot changes with your faculty."
-    },
-    {
       "title": "Division C Monday, Tuesday, and Friday",
-      "detail": "On Monday and Friday, Division C has recess in Period 3 (10:40–11:30) and class in Period 4. Tuesday Period 7 Library is scheduled for Division C only."
+      "detail": "On Monday, Division C has recess in Period 3 (10:40–11:30) and class in Period 4. On Friday, Division C now has recess in Period 4 (11:30–12:20) and DS in Period 3. Tuesday Period 7 Library is scheduled for Division C only."
     },
     {
       "title": "Double-check department notices",

@@ -127,9 +127,9 @@ object ScheduleResolver {
     val targetSection = profile.electiveASectionOrDash()
     return catalog.coreRows.any { row ->
       profile.division.code in row.divs &&
-        row.subject == profile.electiveA.key &&
-        (row.sec == "-" || row.sec == targetSection) &&
-        (row.batch == "1" || row.batch == "2")
+              row.subject == profile.electiveA.key &&
+              (row.sec == "-" || row.sec == targetSection) &&
+              (row.batch == "1" || row.batch == "2")
     }
   }
 
@@ -137,9 +137,9 @@ object ScheduleResolver {
     val targetSection = profile.electiveBSectionOrDash()
     return catalog.coreRows.any { row ->
       profile.division.code in row.divs &&
-        row.subject == profile.electiveB.key &&
-        (row.sec == "-" || row.sec == targetSection) &&
-        (row.batch == "1" || row.batch == "2")
+              row.subject == profile.electiveB.key &&
+              (row.sec == "-" || row.sec == targetSection) &&
+              (row.batch == "1" || row.batch == "2")
     }
   }
 
@@ -422,8 +422,8 @@ object ScheduleResolver {
     if (isSplit) {
       notes += "Split across both listed rooms (${row.room.replace("/", " and ")})."
     }
-    if (row.subject == "RECESS" && profile.division == Division.C && (day == DayOfWeekKey.MON || day == DayOfWeekKey.FRI)) {
-      notes += "Division C takes recess in Period 3 on Monday and Friday."
+    if (row.subject == "RECESS" && profile.division == Division.C && day == DayOfWeekKey.MON) {
+      notes += "Division C takes recess in Period 3 on Monday."
     }
 
     val fullTitle = when (row.subject) {
@@ -591,14 +591,14 @@ object ScheduleResolver {
     for (block in sorted) {
       val prev = merged.lastOrNull()
       val canMerge = prev != null &&
-        prev.endMinutes == block.startMinutes &&
-        prev.subjectKey == block.subjectKey &&
-        prev.batchLabel == block.batchLabel &&
-        prev.fullTeacherName == block.fullTeacherName &&
-        prev.roomDisplay == block.roomDisplay &&
-        prev.classType == block.classType &&
-        prev.sectionLabel == block.sectionLabel &&
-        prev.category == block.category
+              prev.endMinutes == block.startMinutes &&
+              prev.subjectKey == block.subjectKey &&
+              prev.batchLabel == block.batchLabel &&
+              prev.fullTeacherName == block.fullTeacherName &&
+              prev.roomDisplay == block.roomDisplay &&
+              prev.classType == block.classType &&
+              prev.sectionLabel == block.sectionLabel &&
+              prev.category == block.category
 
       if (canMerge && prev != null) {
         merged[merged.lastIndex] = prev.copy(
@@ -811,18 +811,18 @@ object ScheduleResolver {
 
     val activeClass = todayBlocks.firstOrNull {
       it.category != BlockCategory.FREE && !it.isCanceled &&
-        currentMinutes >= it.startMinutes &&
-        currentMinutes < it.endMinutes
+              currentMinutes >= it.startMinutes &&
+              currentMinutes < it.endMinutes
     }
 
     val nextClass = todayBlocks.firstOrNull {
       it.category != BlockCategory.FREE &&
-        it.category != BlockCategory.RECESS &&
-        !it.isCanceled &&
-        it.startMinutes >= (activeClass?.endMinutes ?: currentMinutes)
+              it.category != BlockCategory.RECESS &&
+              !it.isCanceled &&
+              it.startMinutes >= (activeClass?.endMinutes ?: currentMinutes)
     } ?: todayBlocks.firstOrNull {
       it.category != BlockCategory.FREE && !it.isCanceled &&
-        it.startMinutes > currentMinutes
+              it.startMinutes > currentMinutes
     }
 
     val hero = if (activeClass != null) {
@@ -840,8 +840,8 @@ object ScheduleResolver {
       }
       val freeNow = todayBlocks.firstOrNull {
         (it.category == BlockCategory.FREE || it.isCanceled) &&
-          currentMinutes >= it.startMinutes &&
-          currentMinutes < it.endMinutes
+                currentMinutes >= it.startMinutes &&
+                currentMinutes < it.endMinutes
       }
       if (upcoming != null) {
         HeroStatus.Upcoming(

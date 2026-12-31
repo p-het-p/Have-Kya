@@ -20,21 +20,21 @@
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "MON", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-22", "kind": "MINOR" },
                 { "day": "MON", "start": "14:50", "end": "16:30", "room": "-", "kind": "PRACTICAL" },
-                { "day": "WED", "start": "10:40", "end": "11:30", "room": "-", "kind": "MINOR" }
+                { "day": "WED", "start": "10:40", "end": "11:30", "room": "B-002", "kind": "MINOR" }
               ]
             },
             {
               "label": "B",
               "branches": "CSE",
               "isCe": false,
-              "faculty": "EC FACULTY-5",
+              "faculty": "Dr. Minesh Thaker",
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-27", "kind": "MINOR" },
-                { "day": "THU", "start": "10:40", "end": "12:20", "room": "-", "kind": "PRACTICAL" },
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-3", "kind": "MINOR" },
+                { "day": "THU", "start": "10:40", "end": "12:20", "room": "LAB-6-MB", "kind": "PRACTICAL" },
                 { "day": "THU", "start": "14:50", "end": "15:40", "room": "LH-21", "kind": "MINOR" }
               ]
             }
@@ -54,22 +54,22 @@
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
-                { "day": "THU", "start": "10:40", "end": "12:20", "room": "-", "kind": "PRACTICAL" },
-                { "day": "THU", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" }
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "B-426", "kind": "MINOR" },
+                { "day": "THU", "start": "10:40", "end": "12:20", "room": "LAB-4/5-MB", "kind": "PRACTICAL" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "B-527", "kind": "MINOR" }
               ]
             },
             {
               "label": "B",
               "branches": "CSE",
               "isCe": false,
-              "faculty": "Dr. Divyangna Gandhi",
+              "faculty": "EC FACULTY-4",
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
                 { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-27", "kind": "MINOR" },
-                { "day": "MON", "start": "14:50", "end": "16:30", "room": "-", "kind": "PRACTICAL" },
-                { "day": "WED", "start": "10:40", "end": "11:30", "room": "-", "kind": "MINOR" }
+                { "day": "MON", "start": "14:50", "end": "16:30", "room": "LAB-B227-BB", "kind": "PRACTICAL" },
+                { "day": "WED", "start": "10:40", "end": "11:30", "room": "LH-3", "kind": "MINOR" }
               ]
             }
           ]
@@ -79,14 +79,14 @@
     {
       "number": 2,
       "name": "Robotics & Automation",
-      "statusNote": "14:50–16:30 double period is assumed to be the lab (B1/B2). Mini Project schedule not announced.",
+      "statusNote": "Mini Project schedule not announced.",
       "requiresLabBatch": true,
       "subjects": [
         {
           "code": "ME0635",
           "name": "Control of Robotic Systems",
           "coordinator": "Prof. Hardik Mehta",
-          "note": "The source does not label lecture vs. lab slots; the 14:50–16:30 double period is assumed to be the lab.",
+          "note": "",
           "sections": [
             {
               "label": "A",
@@ -98,7 +98,7 @@
               "slots": [
                 { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-21", "kind": "LECTURE" },
                 { "day": "THU", "start": "10:40", "end": "11:30", "room": "LH-21", "kind": "LECTURE" },
-                { "day": "THU", "start": "14:50", "end": "16:30", "room": "-", "kind": "PRACTICAL_LAB" }
+                { "day": "THU", "start": "14:50", "end": "16:30", "room": "LAB-403-B-BB (B1) / B-B226-A (B2)", "kind": "PRACTICAL_LAB" }
               ]
             },
             {
@@ -109,9 +109,9 @@
               "labB1Faculty": "Prof. Hardik Mehta",
               "labB2Faculty": "Dr. A D Dhass",
               "slots": [
-                { "day": "MON", "start": "12:20", "end": "13:10", "room": "-", "kind": "LECTURE" },
-                { "day": "THU", "start": "10:40", "end": "11:30", "room": "-", "kind": "LECTURE" },
-                { "day": "MON", "start": "14:50", "end": "16:30", "room": "-", "kind": "PRACTICAL_LAB" }
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "BB-LH-5", "kind": "LECTURE" },
+                { "day": "THU", "start": "10:40", "end": "11:30", "room": "B-525", "kind": "LECTURE" },
+                { "day": "MON", "start": "14:50", "end": "16:30", "room": "Lab 403", "kind": "PRACTICAL_LAB" }
               ]
             }
           ]
@@ -156,7 +156,7 @@
               "labB2Faculty": "",
               "slots": [
                 { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-20", "kind": "MINOR" },
-                { "day": "WED", "start": "11:30", "end": "12:20", "room": "LH-21", "kind": "MINOR" },
+                { "day": "MON", "start": "15:40", "end": "16:30", "room": "LH-44", "kind": "MINOR" },
                 { "day": "THU", "start": "15:40", "end": "16:30", "room": "LH-21", "kind": "MINOR" }
               ]
             },
@@ -168,9 +168,9 @@
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "MON", "start": "14:50", "end": "16:30", "room": "-", "kind": "PRACTICAL" },
-                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
-                { "day": "THU", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" }
+                { "day": "MON", "start": "14:50", "end": "15:40", "room": "LH-35", "kind": "MINOR" },
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "B-502", "kind": "MINOR" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "LH-B102", "kind": "MINOR" }
               ]
             }
           ]
@@ -189,9 +189,9 @@
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "MON", "start": "14:50", "end": "16:30", "room": "LH-21", "kind": "PRACTICAL" },
+                { "day": "MON", "start": "14:50", "end": "15:40", "room": "LH-43", "kind": "MINOR" },
                 { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-21", "kind": "MINOR" },
-                { "day": "THU", "start": "14:50", "end": "15:40", "room": "LH-19", "kind": "MINOR" }
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "LH-35", "kind": "MINOR" }
               ]
             },
             {
@@ -202,9 +202,9 @@
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "MON", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
-                { "day": "WED", "start": "11:30", "end": "12:20", "room": "-", "kind": "MINOR" },
-                { "day": "THU", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" }
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-44", "kind": "MINOR" },
+                { "day": "MON", "start": "15:40", "end": "16:30", "room": "LH-35", "kind": "MINOR" },
+                { "day": "THU", "start": "15:40", "end": "16:30", "room": "LH-20", "kind": "MINOR" }
               ]
             }
           ]
@@ -231,9 +231,9 @@
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
-                { "day": "THU", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" },
-                { "day": "THU", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" }
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "B-527", "kind": "MINOR" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "LH-36", "kind": "MINOR" },
+                { "day": "THU", "start": "15:40", "end": "16:30", "room": "LH-36", "kind": "MINOR" }
               ]
             }
           ]
@@ -252,8 +252,8 @@
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "MON", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" },
-                { "day": "MON", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" },
+                { "day": "MON", "start": "14:50", "end": "15:40", "room": "B-527", "kind": "MINOR" },
+                { "day": "MON", "start": "15:40", "end": "16:30", "room": "B-527", "kind": "MINOR" },
                 { "day": "WED", "start": "10:40", "end": "11:30", "room": "-", "kind": "MINOR" }
               ]
             }
@@ -282,8 +282,8 @@
               "labB2Faculty": "",
               "slots": [
                 { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-13", "kind": "MINOR" },
-                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-27", "kind": "MINOR" },
-                { "day": "WED", "start": "10:40", "end": "11:30", "room": "-", "kind": "MINOR" }
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "B-502", "kind": "MINOR" },
+                { "day": "MON", "start": "15:40", "end": "16:30", "room": "LH-43", "kind": "MINOR" }
               ]
             },
             {
@@ -294,7 +294,7 @@
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "WED", "start": "11:30", "end": "12:20", "room": "-", "kind": "MINOR" },
+                { "day": "MON", "start": "14:50", "end": "15:40", "room": "LH-27", "kind": "MINOR" },
                 { "day": "THU", "start": "10:40", "end": "11:30", "room": "LH-3", "kind": "MINOR" },
                 { "day": "THU", "start": "11:30", "end": "12:20", "room": "LH-3", "kind": "MINOR" }
               ]
@@ -309,7 +309,7 @@
               "slots": [
                 { "day": "MON", "start": "14:50", "end": "15:40", "room": "LH-21", "kind": "MINOR" },
                 { "day": "MON", "start": "15:40", "end": "16:30", "room": "LH-21", "kind": "MINOR" },
-                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-21", "kind": "MINOR" }
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-20", "kind": "MINOR" }
               ]
             }
           ]
@@ -329,7 +329,7 @@
               "labB2Faculty": "",
               "slots": [
                 { "day": "WED", "start": "11:30", "end": "12:20", "room": "LH-21", "kind": "MINOR" },
-                { "day": "THU", "start": "10:40", "end": "11:30", "room": "LH-21", "kind": "MINOR" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "B-502", "kind": "MINOR" },
                 { "day": "THU", "start": "11:30", "end": "12:20", "room": "LH-21", "kind": "MINOR" }
               ]
             },
@@ -342,8 +342,8 @@
               "labB2Faculty": "",
               "slots": [
                 { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-19", "kind": "MINOR" },
-                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-20", "kind": "MINOR" },
-                { "day": "WED", "start": "10:40", "end": "11:30", "room": "-", "kind": "MINOR" }
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-27", "kind": "MINOR" },
+                { "day": "THU", "start": "15:40", "end": "16:30", "room": "LH-43", "kind": "MINOR" }
               ]
             },
             {
@@ -354,9 +354,9 @@
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-20", "kind": "MINOR" },
-                { "day": "THU", "start": "14:50", "end": "15:40", "room": "LH-21", "kind": "MINOR" },
-                { "day": "THU", "start": "15:40", "end": "16:30", "room": "LH-21", "kind": "MINOR" }
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "B-502", "kind": "MINOR" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "LH-B426", "kind": "MINOR" },
+                { "day": "THU", "start": "15:40", "end": "16:30", "room": "LH-B426", "kind": "MINOR" }
               ]
             }
           ]
@@ -383,9 +383,9 @@
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "MON", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
-                { "day": "MON", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" },
-                { "day": "THU", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" }
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-B527", "kind": "MINOR" },
+                { "day": "MON", "start": "15:40", "end": "16:30", "room": "LH-19", "kind": "MINOR" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "LH-27", "kind": "MINOR" }
               ]
             },
             {
@@ -396,9 +396,9 @@
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "MON", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" },
-                { "day": "WED", "start": "11:30", "end": "12:20", "room": "-", "kind": "MINOR" },
-                { "day": "THU", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" }
+                { "day": "MON", "start": "15:40", "end": "16:30", "room": "B-404", "kind": "MINOR" },
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-44", "kind": "MINOR" },
+                { "day": "THU", "start": "14:50", "end": "15:40", "room": "B-404", "kind": "MINOR" }
               ]
             }
           ]
@@ -417,9 +417,9 @@
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "MON", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" },
-                { "day": "THU", "start": "11:30", "end": "12:20", "room": "-", "kind": "MINOR" },
-                { "day": "THU", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" }
+                { "day": "MON", "start": "14:50", "end": "15:40", "room": "LH-36", "kind": "MINOR" },
+                { "day": "THU", "start": "11:30", "end": "12:20", "room": "B-404", "kind": "MINOR" },
+                { "day": "THU", "start": "15:40", "end": "16:30", "room": "B-303", "kind": "MINOR" }
               ]
             },
             {
@@ -430,9 +430,9 @@
               "labB1Faculty": "",
               "labB2Faculty": "",
               "slots": [
-                { "day": "MON", "start": "12:20", "end": "13:10", "room": "-", "kind": "MINOR" },
-                { "day": "MON", "start": "14:50", "end": "15:40", "room": "-", "kind": "MINOR" },
-                { "day": "THU", "start": "15:40", "end": "16:30", "room": "-", "kind": "MINOR" }
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-B426", "kind": "MINOR" },
+                { "day": "MON", "start": "14:50", "end": "15:40", "room": "LH-19", "kind": "MINOR" },
+                { "day": "THU", "start": "15:40", "end": "16:30", "room": "LH-19", "kind": "MINOR" }
               ]
             }
           ]
@@ -440,7 +440,7 @@
       ]
     },
     {
-      "number": 8,
+      "number": 7,
       "name": "Cyber Security",
       "statusNote": "Schedule not announced.",
       "requiresLabBatch": false,
@@ -452,8 +452,19 @@
           "note": "Schedule not announced.",
           "sections": [
             {
-              "label": "CE",
-              "branches": "Enrolled branches",
+              "label": "A",
+              "branches": "CSE",
+              "isCe": false,
+              "faculty": "Vedantgiri Gosai",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "MON", "start": "12:20", "end": "13:10", "room": "LH-28", "kind": "MINOR" }
+              ]
+            },
+            {
+              "label": "B",
+              "branches": "CE / CSE / IT / ICT",
               "isCe": true,
               "faculty": "Vedantgiri Gosai",
               "labB1Faculty": "",
@@ -469,8 +480,19 @@
           "note": "Schedule not announced.",
           "sections": [
             {
-              "label": "CE",
-              "branches": "Enrolled branches",
+              "label": "A",
+              "branches": "CSE",
+              "isCe": false,
+              "faculty": "Sachin Kadlag",
+              "labB1Faculty": "",
+              "labB2Faculty": "",
+              "slots": [
+                { "day": "TUE", "start": "12:20", "end": "13:10", "room": "LH-28", "kind": "MINOR" }
+              ]
+            },
+            {
+              "label": "B",
+              "branches": "CE / CSE / IT / ICT",
               "isCe": true,
               "faculty": "Sachin Kadlag",
               "labB1Faculty": "",
@@ -482,7 +504,7 @@
       ]
     },
     {
-      "number": 9,
+      "number": 8,
       "name": "Artificial Intelligence",
       "statusNote": "Rooms B403 / B402-A preserved verbatim from source sheet.",
       "requiresLabBatch": false,
@@ -528,7 +550,7 @@
       ]
     },
     {
-      "number": 11,
+      "number": 9,
       "name": "IKS",
       "statusNote": "No subjects or schedule announced.",
       "requiresLabBatch": false,

@@ -25,15 +25,17 @@ class TimetableSystemReceiver : BroadcastReceiver() {
   override fun onReceive(context: Context, intent: Intent) {
     val action = intent.action ?: return
     val isSupported = action == Intent.ACTION_BOOT_COMPLETED ||
-      action == Intent.ACTION_TIME_CHANGED ||
-      action == Intent.ACTION_TIMEZONE_CHANGED ||
-      action == ACTION_WIDGET_BOUNDARY_REFRESH
+            action == Intent.ACTION_MY_PACKAGE_REPLACED ||
+            action == Intent.ACTION_TIME_CHANGED ||
+            action == Intent.ACTION_TIMEZONE_CHANGED ||
+            action == ACTION_WIDGET_BOUNDARY_REFRESH
     if (!isSupported) return
 
     val pendingResult = goAsync()
     CoroutineScope(Dispatchers.IO).launch {
       try {
         val repo = UserPreferencesRepository(context)
+        repo.migrateIfNeeded()
         val (profile, overrides, prefs) = repo.readSnapshot()
         val catalog = runCatching { TimetableDataSource().loadFromAssets(context) }.getOrNull()
         val pruned = ScheduleResolver.pruneExpiredOverrides(overrides)

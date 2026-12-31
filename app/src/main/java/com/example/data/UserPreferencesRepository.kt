@@ -43,6 +43,21 @@ class UserPreferencesRepository(private val context: Context) {
     val QUIET_SUMMARY_ENABLED = booleanPreferencesKey("quiet_summary_enabled")
     val LEAD_TIME_MINUTES = intPreferencesKey("lead_time_minutes")
     val ONGOING_ROOM_ALERT_ENABLED = booleanPreferencesKey("ongoing_room_alert_enabled")
+    val TIMETABLE_DATA_VERSION = intPreferencesKey("timetable_data_version")
+  }
+
+  companion object {
+    const val CURRENT_TIMETABLE_DATA_VERSION = 2
+
+    fun migrateMinorTrackNumber(raw: Int, dataVersion: Int): Int {
+      if (dataVersion >= CURRENT_TIMETABLE_DATA_VERSION || raw <= 0) return raw
+      return when (raw) {
+        8 -> 7
+        9 -> 8
+        11 -> 9
+        else -> raw
+      }
+    }
   }
 
   val profileFlow: Flow<StudentProfile> = context.timetableDataStore.data.map { prefs ->
@@ -74,7 +89,8 @@ class UserPreferencesRepository(private val context: Context) {
   )
 
   private fun mapProfile(prefs: Preferences): StudentProfile {
-    val minorRaw = prefs[Keys.MINOR_TRACK_NUMBER] ?: -1
+    val dataVersion = prefs[Keys.TIMETABLE_DATA_VERSION] ?: 0
+    val minorRaw = migrateMinorTrackNumber(prefs[Keys.MINOR_TRACK_NUMBER] ?: -1, dataVersion)
     val legacyDark = prefs[Keys.DARK_THEME]
     val themeMode = ThemeMode.fromStorage(prefs[Keys.THEME_MODE], legacyDark)
     return StudentProfile(
@@ -93,6 +109,19 @@ class UserPreferencesRepository(private val context: Context) {
       dynamicColorEnabled = prefs[Keys.DYNAMIC_COLOR_ENABLED] ?: false,
       appIconStyle = AppIconStyle.fromStorage(prefs[Keys.APP_ICON_STYLE])
     )
+  }
+
+  suspend fun migrateIfNeeded() {
+    context.timetableDataStore.edit { prefs ->
+      val currentVer = prefs[Keys.TIMETABLE_DATA_VERSION] ?: 0
+      if (currentVer < CURRENT_TIMETABLE_DATA_VERSION) {
+        val rawMinor = prefs[Keys.MINOR_TRACK_NUMBER] ?: -1
+        if (rawMinor > 0) {
+          prefs[Keys.MINOR_TRACK_NUMBER] = migrateMinorTrackNumber(rawMinor, currentVer)
+        }
+        prefs[Keys.TIMETABLE_DATA_VERSION] = CURRENT_TIMETABLE_DATA_VERSION
+      }
+    }
   }
 
   private fun mapOverrides(prefs: Preferences): ScheduleOverrides {
@@ -117,6 +146,7 @@ class UserPreferencesRepository(private val context: Context) {
       prefs[Keys.DARK_THEME] = profile.themeMode == ThemeMode.DARK
       prefs[Keys.DYNAMIC_COLOR_ENABLED] = profile.dynamicColorEnabled
       prefs[Keys.APP_ICON_STYLE] = profile.appIconStyle.storageValue
+      prefs[Keys.TIMETABLE_DATA_VERSION] = CURRENT_TIMETABLE_DATA_VERSION
     }
   }
 

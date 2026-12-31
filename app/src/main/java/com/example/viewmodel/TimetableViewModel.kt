@@ -95,6 +95,7 @@ class TimetableViewModel(application: Application) : AndroidViewModel(applicatio
       try {
         val loaded = dataSource.loadFromAssets(getApplication())
         catalogState.value = loaded
+        prefsRepo.migrateIfNeeded()
         // Prune expired single-date overrides and refresh rolling reminders + widget boundary alarm on launch
         val (_, rawOverrides, _) = prefsRepo.readSnapshot()
         val pruned = ScheduleResolver.pruneExpiredOverrides(rawOverrides)
